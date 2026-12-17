@@ -5,20 +5,19 @@
 [English](README.md) | [简体中文](README.zh-CN.md) | 日本語
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v0.2.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v0.3.0-blue.svg)](CHANGELOG.md)
 [![Validation](https://github.com/KangqiaoLiu/scientific-manuscript-audit/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml)
 
 Scientific Manuscript Audit は、著者や研究チームが投稿前または改訂前に原稿を体系的に点検するためのスキルです。主張が負う立証責任、実際に確認された証拠、問題の修復可能性、範囲を限定した修正要求、そして主要所見と整合する投稿判断を軸に、査読者形式のレポートを生成します。
 
 > **対象範囲：** 本プロジェクトは、著者自身が所有する資料、公開資料、または明示的に処理許可を得た資料を用いた投稿前・改訂時の品質管理を目的としています。人間による査読や編集判断を代替するものではありません。機密扱いの第三者投稿原稿は、該当するジャーナル、機関、および秘密保持方針に基づく明示的な許可なしに処理してはなりません。
 
-## ✨ v0.2.0 の主な変更点
+## ✨ v0.3.0 の主な変更点
 
-- 🧭 **ランタイム設計を簡潔化。** 現行の OpenAI Agent Skills ガイダンスに沿って canonical skill を再設計し、より短く instruction-first な構成にして不要な prompt 負荷を減らしました。
-- 🔎 **証拠優先の独立監査を強化。** 権威ある原稿パッケージから出発し、証拠が実際に支える最も強い貢献を再構成したうえで、技術的妥当性、新規性、科学的意義、投稿先適合性を独立に確認します。
-- 🧩 **OpenAI インターフェース metadata を追加。** `agents/openai.yaml` を追加し、OpenAI/Codex 環境向けの display metadata と default prompt を提供します。
-- 🧪 **ランタイム配布物を整理。** 行動テスト仕様を runtime skill フォルダから外し、完全な routing・atomic・composite 評価セットは引き続き `evals/` に保持します。
-- 🔗 **後方互換性を維持。** skill 名、リポジトリ URL、canonical インストールパス、Claude Code plugin identity は変更していません。
+- **定理と具体的な適用を分けて確認。** 定理の仮定と、対象の系がその仮定を満たすことをそれぞれ確認します。
+- **形式検証の範囲を明示。** 検証された命題を原稿の主張と比較し、既存のログ、再実行、公的な受理を区別します。
+- **初読者の視点で冒頭を確認。** 研究の問いと新たな貢献が伝わるかを調べ、読みやすさと科学的妥当性を分けて評価します。
+- **インストール方法は変更なし。** Codex と Claude Code の配布版は同一の独立したスキルを使用し、他のスキルに依存しません。
 
 完全なリリース履歴は [CHANGELOG.md](CHANGELOG.md) を参照してください。
 

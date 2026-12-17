@@ -5,20 +5,19 @@
 [English](README.md) | 简体中文 | [日本語](README.ja.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v0.2.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v0.3.0-blue.svg)](CHANGELOG.md)
 [![Validation](https://github.com/KangqiaoLiu/scientific-manuscript-audit/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml)
 
 Scientific Manuscript Audit 帮助论文作者与研究团队在投稿或修订前系统检查科研稿件。它生成审稿人风格的报告，并围绕主张所承担的证明责任、已经检查的证据、问题的可修复性、有边界的修改要求以及一致的投稿建议组织分析。
 
 > **使用范围：** 本项目用于作者自有、已经公开或已明确授权材料的投稿前与修订质量控制。它不替代人类同行评审或编辑判断。未经相关期刊、机构和保密规则明确允许，不得处理保密的第三方投稿材料。
 
-## ✨ v0.2.0 有什么新变化
+## ✨ v0.3.0 有什么新变化
 
-- 🧭 **运行时结构更精炼。** 按照当前 OpenAI Agent Skills 指南重写 canonical skill，采用更短、更聚焦的 instruction-first 结构，减少不必要的 prompt 负担。
-- 🔎 **更强调独立、证据优先的核查。** 审查从权威稿件包出发，先重构真正被证据支持的最强贡献，再分别检查技术正确性、创新性、科学意义与投稿匹配度。
-- 🧩 **加入 OpenAI 接口元数据。** 新增 `agents/openai.yaml`，为 OpenAI/Codex 环境提供 display metadata 与默认 prompt。
-- 🧪 **运行时分发更干净。** 行为测试规范不再放入 runtime skill 目录；完整 routing、atomic 与 composite 评测仍保留在 `evals/` 中。
-- 🔗 **保持向后兼容。** skill 名称、仓库地址、canonical 安装路径以及 Claude Code plugin 身份均未改变。
+- **检查定理与应用的衔接。** 分别核对定理的成立条件与具体系统是否满足这些条件。
+- **明确形式化验证的范围。** 对照机器实际验证的命题和稿件主张，区分存档记录、重新运行和官方接收。
+- **从首次阅读者的视角检查开篇。** 看读者能否直接说出研究问题和新增贡献，并把可读性与科学正确性分开判断。
+- **安装方式不变。** 两种分发均使用同一独立技能，无需安装其他技能。
 
 完整版本记录见 [CHANGELOG.md](CHANGELOG.md)。
 
