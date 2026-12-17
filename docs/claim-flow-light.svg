@@ -1,26 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="177" viewBox="0 0 600 177" role="img" aria-labelledby="title desc">
   <title id="title">Claim-centered audit flow</title>
-  <desc id="desc">The audit proceeds from a manuscript claim through burden of proof, evidence, decision-relevant gap, bounded resolution, and recommendation.</desc>
-  <rect width="1000" height="220" rx="18" fill="#ffffff"/>
-  <text x="38" y="42" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="650" fill="#1f2328">Claim-centered audit flow</text>
-  <text x="38" y="66" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#59636e">A recommendation should be traceable to the evidence that actually supports or blocks a manuscript's central claims.</text>
-  <rect x="38" y="88" width="138" height="86" rx="14" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-    <text x="107" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f2328">Claim</text>
-    <text x="107" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">What is being asserted</text>
-    <path d="M 176 131 L 193 131" stroke="#d0d7de" stroke-width="2"/><path d="M 188 126 L 193 131 L 188 136" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="196" y="88" width="138" height="86" rx="14" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-    <text x="265" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f2328">Burden</text>
-    <text x="265" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">What evidence would make it credible</text>
-    <path d="M 334 131 L 351 131" stroke="#d0d7de" stroke-width="2"/><path d="M 346 126 L 351 131 L 346 136" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="354" y="88" width="138" height="86" rx="14" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-    <text x="423" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f2328">Evidence</text>
-    <text x="423" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">What was actually inspected</text>
-    <path d="M 492 131 L 509 131" stroke="#d0d7de" stroke-width="2"/><path d="M 504 126 L 509 131 L 504 136" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="512" y="88" width="138" height="86" rx="14" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-    <text x="581" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f2328">Gap</text>
-    <text x="581" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">What remains decision-relevant</text>
-    <path d="M 650 131 L 667 131" stroke="#d0d7de" stroke-width="2"/><path d="M 662 126 L 667 131 L 662 136" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="670" y="88" width="138" height="86" rx="14" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
-    <text x="739" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f2328">Resolution</text>
-    <text x="739" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">What bounded fix would close the gap</text>
-    <path d="M 808 131 L 825 131" stroke="#d0d7de" stroke-width="2"/><path d="M 820 126 L 825 131 L 820 136" fill="none" stroke="#d0d7de" stroke-width="2"/><rect x="828" y="88" width="138" height="86" rx="14" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
-    <text x="897" y="120" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#1f2328">Recommendation</text>
-    <text x="897" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#59636e">How does that change the decision</text>
-    
+  <desc id="desc">Claim, proof needed, evidence inspected, decision-relevant gap, resolution, then recommendation.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 2 1 L 7 4.5 L 2 8" fill="none" stroke="#57606a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="600" height="177" rx="16" fill="#ffffff"/>
+  <g class="flow-arrows" fill="none" stroke="#57606a" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M 189 40 H 207"/>
+    <path d="M 391 40 H 409"/>
+    <path d="M 502 75 V 102"/>
+    <path d="M 411 137 H 393"/>
+    <path d="M 209 137 H 191"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24292f">
+    <g class="step">
+      <rect x="12" y="12" width="172" height="56" rx="12" fill="#f6f8fa" stroke="#0969da" stroke-width="2"/>
+      <text x="98" y="47">Claim</text>
+    </g>
+    <g class="step">
+      <rect x="214" y="12" width="172" height="56" rx="12" fill="#f6f8fa" stroke="#0969da" stroke-width="2"/>
+      <text x="300" y="47">Proof needed</text>
+    </g>
+    <g class="step">
+      <rect x="416" y="12" width="172" height="56" rx="12" fill="#f6f8fa" stroke="#0969da" stroke-width="2"/>
+      <text x="502" y="47">Evidence</text>
+    </g>
+    <g class="step">
+      <rect x="416" y="109" width="172" height="56" rx="12" fill="#f6f8fa" stroke="#0969da" stroke-width="2"/>
+      <text x="502" y="144">Gap</text>
+    </g>
+    <g class="step">
+      <rect x="214" y="109" width="172" height="56" rx="12" fill="#f6f8fa" stroke="#0969da" stroke-width="2"/>
+      <text x="300" y="144">Resolution</text>
+    </g>
+    <g class="step">
+      <rect x="12" y="109" width="172" height="56" rx="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+      <text x="98" y="143" font-size="18">Recommendation</text>
+    </g>
+  </g>
 </svg>
