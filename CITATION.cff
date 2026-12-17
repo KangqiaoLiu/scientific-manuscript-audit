@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Liu"
     given-names: "Kangqiao"
-version: "0.3.0"
+version: "2.0.0"
 date-released: "2026-12-17"
 repository-code: "https://github.com/KangqiaoLiu/scientific-manuscript-audit"
 license: "Apache-2.0"

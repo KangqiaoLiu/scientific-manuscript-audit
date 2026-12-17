@@ -2,7 +2,7 @@
 
 All notable changes are recorded in this file.
 
-## [0.3.0] - 2026-12-17
+## [2.0.0] - 2026-12-17
 
 - Check general theorems and the evidence for their concrete application separately.
 - Compare formal theorem statements with manuscript claims and distinguish kinds of verification evidence.

@@ -5,7 +5,7 @@
 English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v0.3.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v2.0.0-blue.svg)](CHANGELOG.md)
 [![Validation](https://github.com/KangqiaoLiu/scientific-manuscript-audit/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml)
 
 <picture>
@@ -18,7 +18,7 @@ Scientific Manuscript Audit helps authors and research teams examine manuscripts
 
 > **Scope:** This project is intended for author-owned, public, or explicitly authorized materials used in pre-submission and revision quality control. It is not a substitute for human peer review or editorial judgment. Confidential third-party submissions must not be processed without explicit permission under the applicable journal, institutional, and confidentiality policies.
 
-## ✨ What's new in v0.3.0
+## ✨ What's new in v2.0.0
 
 - **Check the theorem-to-application link.** Verify the stated assumptions both in the theorem and in the system to which it is applied.
 - **Report the exact scope of formal verification.** Compare the checked statement with the manuscript and distinguish archived evidence, fresh reproduction, and official acceptance.

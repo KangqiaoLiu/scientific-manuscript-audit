@@ -5,14 +5,14 @@
 [English](README.md) | 简体中文 | [日本語](README.ja.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v0.3.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v2.0.0-blue.svg)](CHANGELOG.md)
 [![Validation](https://github.com/KangqiaoLiu/scientific-manuscript-audit/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml)
 
 Scientific Manuscript Audit 帮助论文作者与研究团队在投稿或修订前系统检查科研稿件。它生成审稿人风格的报告，并围绕主张所承担的证明责任、已经检查的证据、问题的可修复性、有边界的修改要求以及一致的投稿建议组织分析。
 
 > **使用范围：** 本项目用于作者自有、已经公开或已明确授权材料的投稿前与修订质量控制。它不替代人类同行评审或编辑判断。未经相关期刊、机构和保密规则明确允许，不得处理保密的第三方投稿材料。
 
-## ✨ v0.3.0 有什么新变化
+## ✨ v2.0.0 有什么新变化
 
 - **检查定理与应用的衔接。** 分别核对定理的成立条件与具体系统是否满足这些条件。
 - **明确形式化验证的范围。** 对照机器实际验证的命题和稿件主张，区分存档记录、重新运行和官方接收。
