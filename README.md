@@ -9,7 +9,7 @@ English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/claim-flow-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/claim-flow-light.svg">
-  <img alt="Claim-centered manuscript audit flow" src="docs/claim-flow-light.svg">
+  <img alt="Audit flow: claim, proof needed, evidence, gap, resolution, recommendation." src="docs/claim-flow-light.svg">
 </picture>
 
 **Find the manuscript claims that need more evidence before you submit.**
