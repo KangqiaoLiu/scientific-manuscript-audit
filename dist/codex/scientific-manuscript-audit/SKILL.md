@@ -21,19 +21,21 @@ Use the traceable chain:
 
 `claim → burden of proof → inspected evidence → decision-relevant gap → bounded resolution → recommendation impact`
 
-Read the underlying argument and evidence directly. Prior referee reports, author responses, or earlier audits provide context and pointers; they do not substitute for independent verification of the current materials.
+Locate each result’s exact hypotheses, evidence type, and primary proof or data. Read those materials directly. When a conditional theorem is applied to a concrete system, check the theorem and the verification of its hypotheses separately. Prior referee reports and responses can locate evidence, but cannot substitute for checking it.
+
+When a second review is authorized, provide the reviewer with the evidence needed to assess the claim independently and ask them to identify the precise step, consequence, and proportionate remedy. Do not disclose confidential material beyond the permissions granted, or present a second model pass as human review.
 
 ## Test the evidence
 
 1. Trace each decision-relevant claim through definitions, assumptions, derivations, methods, data, controls, figures, tables, code, supplements, and cited literature.
-2. Check the technical steps that determine the result. Reproduce calculations, limiting cases, or numerical comparisons with available tools when that materially strengthens the audit.
+2. Check the technical steps that determine the result. Follow the quantifiers through relevant boundary cases, normalizations, size ranges, and orders of limits. A small exact case can refute a universal claim; agreement in finitely many cases cannot establish one. Reproduce calculations when they can resolve a decision-relevant uncertainty.
 3. Test whether the measured quantity, proxy, extremum, average, surrogate, parameter sweep, or control actually represents the scientific endpoint or transformation claimed.
 4. Check robustness, uncertainty, convergence of claim-bearing quantities, selection effects, leakage, repeated-run support, figure-code-text consistency, and alternative explanations when relevant.
-5. Compare the contribution with the closest scientifically relevant work when novelty or venue fit depends on it. Distinguish a new theorem or mechanism from a corollary, application, embedding, reformulation, model-level observation, or known construction under new notation.
+5. Compare the contribution with the closest scientifically relevant work when novelty or venue fit depends on it. For a disputed assumption, coefficient, or attribution, consult the exact statement in the primary source and give credit for inherited results. Distinguish a new theorem or mechanism from a corollary, application, embedding, reformulation, model-level observation, or known construction under new notation.
 6. Describe who can use the result, which question it resolves, how general the supported conclusion is, and which wider mechanisms or directions it opens.
 7. For revisions, verify the changed manuscript and supporting evidence against each substantive concern; use the response letter to locate changes, not as proof that a concern is resolved.
 
-Perform at least one nontrivial sanity check when feasible. State what was checked and what remains unchecked.
+Choose an independent check that can change the assessment. Separately, read the opening as a first-time reader: can they tell what question the paper answers, what the result adds, and why it matters without piecing together later sections? Keep readability issues distinct from missing evidence.
 
 ## Track evidence status
 
@@ -44,7 +46,7 @@ Distinguish important assertions as needed:
 - **Verification required**: depends on literature, external facts, unavailable data, or computation not yet checked.
 - **Outside verified scope**: available evidence or tool access is insufficient for a reliable judgment.
 
-Never invent citations, calculations, experiments, source access, or verification steps.
+For formal verification, compare the manuscript’s claim with the actual theorem, including the domain, hypotheses, quantifiers, and conclusion. Report the theorem identifier, dependency versions, and the evidence supporting verified status when available. Distinguish an archived log, a fresh run, and an official acceptance decision. For reference metadata, say whether a primary record was inspected or only a secondary index was available. Never invent citations, calculations, source access, or verification steps.
 
 ## Calibrate findings by decision impact and recoverability
 

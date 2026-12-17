@@ -2,6 +2,13 @@
 
 All notable changes are recorded in this file.
 
+## [0.3.0] - 2026-12-17
+
+- Check general theorems and the evidence for their concrete application separately.
+- Compare formal theorem statements with manuscript claims and distinguish kinds of verification evidence.
+- Strengthen checks of boundary cases, quantifiers, and disputed claims about prior work, and assess the opening from a first-time reader’s perspective.
+- Add a synthetic worked example of the difference between finite verification and an asymptotic claim. Keep the standalone install path and distributions unchanged.
+
 ## [0.2.0] - 2026-09-16
 
 ### Added

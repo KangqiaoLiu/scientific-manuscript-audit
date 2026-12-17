@@ -4,3 +4,4 @@ These examples use fully synthetic material. They demonstrate the report schema 
 
 - [Claim-to-endpoint audit](claim-to-endpoint.md)
 - [Revision-resolution audit](revision-resolution.md)
+- [Formal verification scope](formal-verification-scope.md)
