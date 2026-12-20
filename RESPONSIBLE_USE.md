@@ -37,4 +37,4 @@ Public contributions should use synthetic, public-domain, openly licensed, or ot
 
 ## Disclaimer
 
-The software and documentation are provided under the Apache License 2.0. The skill may produce inaccurate, incomplete, or unsuitable analysis. It does not provide legal advice, institutional authorization, journal-policy approval, or a guarantee of publication outcomes. Users assume responsibility for verification, confidentiality, compliance, disclosure, and use of the resulting analysis.
+The software and documentation are provided under MITNC-1.0. The skill may produce inaccurate, incomplete, or unsuitable analysis. It does not provide legal advice, institutional authorization, journal-policy approval, or a guarantee of publication outcomes. Users assume responsibility for verification, confidentiality, compliance, disclosure, and use of the resulting analysis.

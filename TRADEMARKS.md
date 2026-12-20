@@ -2,7 +2,7 @@
 
 `Scientific Manuscript Audit` and any official project logos are identifiers of the project maintained by Kangqiao Liu. This policy does not claim that any name or logo is registered as a trademark in any jurisdiction.
 
-The Apache License 2.0 governs use of the repository's source code and documentation. It does not grant permission to use project names, logos, or other branding in a way that suggests endorsement, certification, sponsorship, or official status.
+MITNC-1.0 governs use of the current distribution of the repository's source code and documentation. It does not grant permission to use project names, logos, or other branding in a way that suggests endorsement, certification, sponsorship, or official status.
 
 ## Permitted uses
 
@@ -27,4 +27,4 @@ Do not:
 
 Good-faith community discussion, education, criticism, citation, and compatibility references are permitted when they are accurate and do not create confusion about endorsement or official status.
 
-This policy concerns project identity and branding. It does not change the permissions granted under the Apache License 2.0 for source code and documentation.
+This policy concerns project identity and branding. It does not change the permissions granted under the applicable license for source code and documentation.

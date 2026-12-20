@@ -211,7 +211,7 @@ def validate_repository_security() -> None:
     pr_template = (ROOT / ".github" / "pull_request_template.md").read_text(encoding="utf-8")
     for fragment in (
         "I have the right to submit",
-        "submitted under the Apache License 2.0",
+        "submitted under MITNC-1.0",
         "No confidential manuscript",
     ):
         if fragment not in pr_template:

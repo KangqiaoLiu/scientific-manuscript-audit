@@ -3,7 +3,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | 日本語
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-v2.0.0-blue.svg)](CHANGELOG.md)
 [![Validation](https://github.com/KangqiaoLiu/scientific-manuscript-audit/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml)
 
@@ -15,7 +15,7 @@
 
 **投稿前に、どの主張に追加の根拠が必要かを確認する。**
 
-Scientific Manuscript Audit は、Codex と Claude Code 向けのオープンソーススキルです。原稿と関連資料をもとに、根拠がどこまで結論を支えるかを確認し、投稿判断に影響する問題とその解決方法を示します。
+Scientific Manuscript Audit は、Codex と Claude Code 向けのソース公開型スキルです。原稿と関連資料をもとに、根拠がどこまで結論を支えるかを確認し、投稿判断に影響する問題とその解決方法を示します。
 
 ## 簡単な例
 
@@ -81,4 +81,6 @@ cp -R skills/scientific-manuscript-audit ~/.claude/skills/
 
 リポジトリには、スキル選択の確認用ケース 60 件と合成監査課題 18 件、評価基準、自動パッケージ検証が含まれます。これらは評価用の資料であり、特定のモデルが実際の原稿で高い性能を示すことを保証するものではありません。
 
-[評価手順](docs/EVALUATION.md) · [貢献ガイド](CONTRIBUTING.md) · [変更履歴](CHANGELOG.md) · [引用情報](CITATION.cff) · [Apache-2.0 ライセンス](LICENSE)
+[評価手順](docs/EVALUATION.md) · [貢献ガイド](CONTRIBUTING.md) · [変更履歴](CHANGELOG.md) · [引用情報](CITATION.cff) · [MITNC-1.0 ライセンス](LICENSE)
+
+現在の配布物には MITNC-1.0 が適用されます。以前の配布物に Apache 2.0 で付与された権利は影響を受けません。独立した利用者はライセンスの条件に従い、自ら選んだツールを引き続き使用できます。

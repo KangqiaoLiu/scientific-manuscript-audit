@@ -12,7 +12,7 @@ Describe the behavioral or documentation change.
 ## Contribution and data rights
 
 - [ ] I have the right to submit every file, example, dataset fragment, and other material in this contribution.
-- [ ] I agree that this contribution is submitted under the Apache License 2.0.
+- [ ] I agree that this contribution is submitted under MITNC-1.0.
 - [ ] No confidential manuscript, private review material, editor correspondence, personal data, credentials, local paths, or restricted third-party material is included.
 
 ## Expected effect

@@ -5,7 +5,7 @@ Contributions are welcome for review logic, documentation, synthetic evaluation 
 ## Contribution requirements
 
 - Submit only material that you have the right to contribute.
-- By submitting a contribution, you agree that it is provided under the Apache License 2.0 unless a separate written agreement applies.
+- By submitting a contribution, you agree that it is provided under MITNC-1.0 unless a separate written agreement applies.
 - Use original, public-domain, openly licensed, or otherwise redistributable material.
 - Exclude confidential manuscripts, real private referee reports, editor correspondence, personal data, credentials, and local paths.
 - Keep claims supported by tests or clearly identified design rationale.
