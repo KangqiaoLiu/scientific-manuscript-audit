@@ -17,7 +17,7 @@
       },
       "source": "./",
       "repository": "https://github.com/KangqiaoLiu/scientific-manuscript-audit",
-      "license": "Apache-2.0",
+      "license": "LicenseRef-MITNC-1.0",
       "keywords": [
         "scientific-manuscript",
         "peer-review",

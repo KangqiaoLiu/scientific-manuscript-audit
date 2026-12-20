@@ -3,7 +3,7 @@
 
 [English](README.md) | 简体中文 | [日本語](README.ja.md)
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-v2.0.0-blue.svg)](CHANGELOG.md)
 [![Validation](https://github.com/KangqiaoLiu/scientific-manuscript-audit/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml)
 
@@ -15,7 +15,7 @@
 
 **投稿前，找出论文里哪些主张还缺证据。**
 
-Scientific Manuscript Audit 是面向 Codex 和 Claude Code 的开源技能。给它当前稿件和支撑材料，它会检查证据究竟支持哪些结论，指出可能影响投稿判断的问题，并说明怎么解决。
+Scientific Manuscript Audit 是面向 Codex 和 Claude Code 的源码公开技能。给它当前稿件和支撑材料，它会检查证据究竟支持哪些结论，指出可能影响投稿判断的问题，并说明怎么解决。
 
 ## 一个例子
 
@@ -81,4 +81,6 @@ cp -R skills/scientific-manuscript-audit ~/.claude/skills/
 
 仓库包含 60 个技能触发案例和 18 个合成审查任务，以及评分规则和自动打包检查。这些是评测材料，不代表任何特定模型在真实稿件上的表现。
 
-[评测流程](docs/EVALUATION.md) · [参与贡献](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) · [引用信息](CITATION.cff) · [Apache-2.0 许可](LICENSE)
+[评测流程](docs/EVALUATION.md) · [参与贡献](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) · [引用信息](CITATION.cff) · [MITNC-1.0 许可](LICENSE)
+
+当前版本采用 MITNC-1.0。此前版本已按 Apache 2.0 授予的权利不受影响。独立用户仍可依照许可条款使用自己选择的工具。

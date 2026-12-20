@@ -86,7 +86,7 @@ class RepositoryTests(unittest.TestCase):
             self.assertTrue((ROOT / path).is_file(), path)
         pr_template = (ROOT / ".github/pull_request_template.md").read_text(encoding="utf-8")
         self.assertIn("I have the right to submit", pr_template)
-        self.assertIn("submitted under the Apache License 2.0", pr_template)
+        self.assertIn("submitted under MITNC-1.0", pr_template)
 
     def test_version_and_plugin_metadata_are_aligned(self) -> None:
         version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()

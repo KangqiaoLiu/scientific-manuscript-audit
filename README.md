@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-v2.0.0-blue.svg)](CHANGELOG.md)
 [![Validation](https://github.com/KangqiaoLiu/scientific-manuscript-audit/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml)
 
@@ -14,7 +14,7 @@ English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
 **Find the manuscript claims that need more evidence before you submit.**
 
-Scientific Manuscript Audit is an open-source skill for Codex and Claude Code. Give it a draft and its supporting material. It checks what the evidence actually establishes, flags the issues that could change a submission decision, and explains what would resolve them.
+Scientific Manuscript Audit is a source-available skill for Codex and Claude Code. Give it a draft and its supporting material. It checks what the evidence actually establishes, flags the issues that could change a submission decision, and explains what would resolve them.
 
 ## A quick example
 
@@ -80,4 +80,6 @@ Use only author-owned, public, or explicitly authorized material. The audit is a
 
 The repository includes 60 routing cases and 18 synthetic audit tasks, with a rubric and automated package checks. These are test materials, not evidence that any particular model performs well on real manuscripts.
 
-[Evaluation protocol](docs/EVALUATION.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Citation](CITATION.cff) · [Apache-2.0 license](LICENSE)
+[Evaluation protocol](docs/EVALUATION.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Citation](CITATION.cff) · [MITNC-1.0 license](LICENSE)
+
+The current distribution is licensed under MITNC-1.0. Rights already granted under Apache 2.0 for earlier distributions remain unaffected. Independent users may continue using the skill with their own chosen tools for their own purposes, subject to the license.
